@@ -20,9 +20,9 @@
 
 ### ⬇️ [Download the latest version](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/latest)
 
-Direct installer for the current stable release, **v1.0.11**:
+Direct installer for the current stable release, **v1.0.12**:
 
-**[Microstock-Metamaster-Setup-1.0.11.exe](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/download/v1.0.11/Microstock-Metamaster-Setup-1.0.11.exe)**
+**[Microstock-Metamaster-Setup-1.0.12.exe](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/download/v1.0.12/Microstock-Metamaster-Setup-1.0.12.exe)**
 
 - Requires **Windows 10 or 11 (64-bit)**.
 - The installer is not code-signed yet, so Windows SmartScreen may show a warning.
@@ -64,17 +64,20 @@ Direct installer for the current stable release, **v1.0.11**:
 - **AI files must be PDF-compatible** — in Adobe Illustrator, save with
   *"Create PDF Compatible File"* ticked.
 - **Bring your own Gemini API key** — metadata generation runs on your own key.
+- **3-day free trial** — sign up in the app and the trial starts automatically,
+  no approval needed.
 - **Originals are never changed** — metadata is embedded into copies, and
   Convert always writes new files.
 
-## What's new in v1.0.11
+## What's new in v1.0.12
 
-- Refreshed dashboard
-- New **Convert** and **FTP Upload** tools
-- Batch intake improvements — faster queue, live generation sessions
-- Convert engine fix so image conversion works in the shipped build
-- Large AI/EPS files now render safely within size limits at high scale
-- Original Microstock Metamaster icon across installer, shortcut and taskbar
+- **Sign Up starts a 3-day free trial automatically** — no administrator
+  approval needed; this PC counts as one device on your account
+- Optional **WhatsApp number** field on the Sign Up form
+- **Help guide in Bangla and English** with a language toggle
+- Convert window: new **Open Output Folder** button opens the folder where
+  the current batch was saved
+- What's New popup now shows only the current version's changes
 
 ## About this repository
 
