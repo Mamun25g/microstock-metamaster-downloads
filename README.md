@@ -20,9 +20,9 @@
 
 ### ⬇️ [Download the latest version](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/latest)
 
-Direct installer for the current stable release, **v1.0.13**:
+Direct installer for the current stable release, **v1.0.14**:
 
-**[Microstock-Metamaster-Setup-1.0.13.exe](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/download/v1.0.13/Microstock-Metamaster-Setup-1.0.13.exe)**
+**[Microstock-Metamaster-Setup-1.0.14.exe](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/download/v1.0.14/Microstock-Metamaster-Setup-1.0.14.exe)**
 
 - Requires **Windows 10 or 11 (64-bit)**.
 - The installer is not code-signed yet, so Windows SmartScreen may show a warning.
@@ -69,15 +69,16 @@ Direct installer for the current stable release, **v1.0.13**:
 - **Originals are never changed** — metadata is embedded into copies, and
   Convert always writes new files.
 
-## What's new in v1.0.13
+## What's new in v1.0.14
 
-- **Much faster login** — the account server now runs on Cloudflare, so
-  signing in takes about a second instead of waiting for the old server
-  to wake up
-- The previous server stays as an **automatic fallback** — if the main
-  server cannot be reached, the app tries the backup by itself
-- Sign Up still starts a **3-day free trial automatically**, no approval
-  needed
+- **Uninstall removes everything** — the app, settings, saved API key,
+  history and cache. Updating to a new version still keeps all your
+  settings and data
+- **Automatic temp cleanup** — temporary files from Convert and uploads
+  are removed, including old leftovers when the app starts
+- **Preview cache capped at 200 MB** — EPS/AI previews are stored small
+  and the cache no longer fills your PC storage; existing oversized
+  cache is cleaned automatically
 
 ## About this repository
 
