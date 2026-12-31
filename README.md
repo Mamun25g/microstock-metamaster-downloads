@@ -20,9 +20,9 @@
 
 ### ⬇️ [Download the latest version](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/latest)
 
-Direct installer for the current stable release, **v1.0.14**:
+Direct installer for the current stable release, **v1.2.0**:
 
-**[Microstock-Metamaster-Setup-1.0.14.exe](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/download/v1.0.14/Microstock-Metamaster-Setup-1.0.14.exe)**
+**[Microstock-Metamaster-Setup-1.2.0.exe](https://github.com/Mamun25g/microstock-metamaster-downloads/releases/download/v1.2.0/Microstock-Metamaster-Setup-1.2.0.exe)**
 
 - Requires **Windows 10 or 11 (64-bit)**.
 - The installer is not code-signed yet, so Windows SmartScreen may show a warning.
@@ -69,16 +69,20 @@ Direct installer for the current stable release, **v1.0.14**:
 - **Originals are never changed** — metadata is embedded into copies, and
   Convert always writes new files.
 
-## What's new in v1.0.14
+## What's new in v1.2.0
 
-- **Uninstall removes everything** — the app, settings, saved API key,
-  history and cache. Updating to a new version still keeps all your
-  settings and data
-- **Automatic temp cleanup** — temporary files from Convert and uploads
-  are removed, including old leftovers when the app starts
-- **Preview cache capped at 200 MB** — EPS/AI previews are stored small
-  and the cache no longer fills your PC storage; existing oversized
-  cache is cleaned automatically
+- **One free trial per PC** — the computer is recognised by its hardware,
+  so uninstalling and reinstalling cannot start a second 3-day trial.
+  Paid and admin accounts are never blocked, and one account can still be
+  used on 2–3 PCs by logging out and in
+- **Packages and payment in the app** — 1 Month ৳100, 3 Months ৳250,
+  12 Months ৳1,000 by bKash, Nagad, Rocket, Upay or CellFin Send Money,
+  with a Copy button for the number
+- **Expiry reminder** — 3 days before your account ends, Renew opens the
+  packages and payment window
+- **Referral** — share your referral link from Settings; when a friend
+  signs up with your code and buys a package, you get 7 extra days free
+- **Welcome email** on sign-up, plus an optional referral code field
 
 ## About this repository
 
